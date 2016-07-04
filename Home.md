@@ -1,2 +1,2 @@
 # Аттестация
-[Виктория Виничук](https://github.com/angelcharly)
+[Виктория Виничук](https://github.com/ange187)
