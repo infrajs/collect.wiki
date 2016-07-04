@@ -1,2 +1,3 @@
 # Аттестация
-[Виктория Виничук](https://github.com/ange187)
+* [Кияткин Антон](https://github.com/akiyatkin)
+* [Виктория Виничук](https://github.com/ange187)
